@@ -521,3 +521,6 @@ body.nav-open .new-here { opacity: 0; pointer-events: none; }
   /* nothing on the page can draw over the open menu */
   body.nav-open main, body.nav-open .site-footer, body.nav-open .new-here, body.nav-open .backdrop { visibility: hidden; }
 }
+
+/* "Resumes January 9" style notes on monthly events */
+.pill-note { background: rgb(246 185 43 / .16); color: var(--gold-text); text-transform: none; letter-spacing: 0; font-size: .72rem; margin-left: .25rem; }

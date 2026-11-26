@@ -93,7 +93,7 @@
       <h3 class="h-sm mt">Each month</h3>
       <ul class="monthly">
         {{ range hugo.Data.schedule.monthly }}
-        <li><span class="monthly-when">{{ .when }}</span><span>{{ .name }}{{ with .time }} <span class="muted">· {{ . }}</span>{{ end }}</span></li>
+        <li><span class="monthly-when">{{ .when }}</span><span>{{ .name }}{{ with .time }} <span class="muted">· {{ . }}</span>{{ end }}{{ with .note }} <span class="pill pill-note">{{ . }}</span>{{ end }}</span></li>
         {{ end }}
       </ul>
     </div>

@@ -1,22 +1,25 @@
 # Upcoming events. Past dates drop off automatically at build time.
-- date: 2026-11-02
-  name: "Spilling the Tea: Women's Bible Study"
-  time: "6:00 pm"
-- date: 2026-11-14
-  name: Breakfast Fundraiser
-  time: "8–11 am"
-  note: "$12 per plate"
-- date: 2026-11-22
-  name: Operation Christmas Child shoeboxes due
-  url: /serve/#operation-christmas-child
-- date: 2026-11-22
-  name: Thanksgiving Potluck Dinner
-  note: Following worship
+- date: 2026-12-06
+  name: Churchwide Annual Meeting
+- date: 2026-12-09
+  name: Santa Shop
+  note: Also December 13
 - date: 2026-12-12
   name: Winter Market
   time: "10 am – 3 pm"
+- date: 2026-12-13
+  name: Santa Shop
+- date: 2026-12-13
+  name: Packing Party & Soup Supper
+  note: Deadline for Angel Tree gifts
 - date: 2026-12-16
   name: Christmas Children's Program
+- date: 2026-12-20
+  name: Living Nativity
+  note: During worship
+- date: 2026-12-21
+  name: Sweet Swap
+  time: "6:00 pm"
 - date: 2027-05-02
   name: Westside Derby Dash 5K
   time: "2:00 pm"
