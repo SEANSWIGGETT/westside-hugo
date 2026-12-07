@@ -48,4 +48,8 @@ It’s time to pack your shoeboxes! Some ideas:
 - **Clothing accessories:** tops, socks, hair bows, gloves
 {{< /feature >}}
 
+## Angel Tree
+
+Help give Christmas gifts to children who might otherwise go without. [How to take part →](/angel-tree/)
+
 {{< gallery "serve-1.jpg|Volunteers serving a meal, serve-2.jpg|Volunteers in the fellowship hall, serve-occ-2.jpg|Shoeboxes ready for Operation Christmas Child" >}}
