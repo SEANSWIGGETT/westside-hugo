@@ -70,6 +70,11 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 1.75rem 0; }
 .backdrop .bg-scene-1 { animation-delay: 16s; }
 .backdrop .bg-scene-2 { animation-delay: 34s; }
 @keyframes bg-scenes { 0% { opacity: 0; } 5% { opacity: 1; } 33% { opacity: 1; } 38% { opacity: 0; } 100% { opacity: 0; } }
+/* its own compositor layer, so scrolling never repaints it */
+.backdrop { contain: strict; transform: translateZ(0); }
+/* while the page scrolls, hold the slow background animations still (see main.js) */
+.is-scrolling .backdrop .bg-scene, .is-scrolling .hero-rays, .is-scrolling .hero-motes i,
+.is-scrolling .hero-media img, .is-scrolling .page-hero-media img { animation-play-state: paused; }
 /* scrim keeps text legible while the scenes still read through */
 .backdrop::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgb(4 18 20 / .5), rgb(4 18 20 / .66)); }
 
@@ -410,7 +415,7 @@ h1, h2 { letter-spacing: -.025em; }
 @keyframes fade-up { from { opacity: 0; transform: translateY(14px); } }
 
 /* Service-times ticker */
-.ticker { overflow: hidden; border-block: 1px solid var(--glass-line); background: rgb(246 185 43 / .1); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); padding: 1.05rem 0; -webkit-mask: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); mask: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }
+.ticker { overflow: hidden; border-block: 1px solid var(--glass-line); background: rgb(246 185 43 / .1); padding: 1.05rem 0; -webkit-mask: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); mask: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }
 .ticker-track { display: flex; width: max-content; animation: ticker 38s linear infinite; }
 .ticker:hover .ticker-track { animation-play-state: paused; }
 .ticker-group { display: flex; align-items: center; gap: 1.75rem; padding-right: 1.75rem; font: 500 clamp(1.15rem, 2.2vw, 1.6rem)/1 var(--serif); white-space: nowrap; color: var(--cream); }

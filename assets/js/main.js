@@ -12,6 +12,17 @@
   onScroll();
   window.addEventListener('scroll', onScroll, { passive: true });
 
+  // Smooth scrolling: the frosted-glass panels re-blur whatever is behind them, and the backdrop
+  // scenes, hero rays and motes are always moving, so every scroll frame re-blurred a moving image.
+  // Hold those slow animations still while the page is scrolling and let them carry on once it stops.
+  let scrollIdle;
+  const root = document.documentElement;
+  window.addEventListener('scroll', () => {
+    if (!root.classList.contains('is-scrolling')) root.classList.add('is-scrolling');
+    clearTimeout(scrollIdle);
+    scrollIdle = setTimeout(() => root.classList.remove('is-scrolling'), 180);
+  }, { passive: true });
+
   if (toggle) {
     const setOpen = (open) => {
       document.body.classList.toggle('nav-open', open);
