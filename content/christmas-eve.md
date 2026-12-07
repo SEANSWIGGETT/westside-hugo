@@ -6,7 +6,7 @@ layout: holiday
 aliases: ["/christmas/", "/christmaseve/"]
 # Update each year. After the date passes, the page says "next year's date coming soon" (from the next weekly rebuild).
 date_next: 2026-12-24
-time_next: "6:00 pm"
+time_next: "7:00 pm"
 streamed: true
 card_label: Christmas Eve service
 first_visit: Christmas Eve is a great night for a first visit.
