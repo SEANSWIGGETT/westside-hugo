@@ -1,0 +1,53 @@
+{{ define "main" }}
+{{ partial "page-hero.html" . }}
+<section class="section">
+  <div class="wrap help-grid">
+    <div class="visit-card">
+      <h2 class="h-lg">Talk to someone</h2>
+      <p class="help-note">The quickest way to reach us is a phone call or a Facebook message. Pastor Faron or someone from the church will get back to you.</p>
+      <div class="hero-actions">
+        <a class="btn btn-teal" href="tel:{{ replace site.Params.phone "-" "" }}">Call {{ site.Params.phone }}</a>
+        <a class="btn btn-outline" href="{{ site.Params.facebook }}" rel="noopener">Message us on Facebook</a>
+      </div>
+      <hr>
+      <h3 class="h-sm">What we can help with</h3>
+      <ul class="tags" aria-label="Ways we can help">
+        <li>Prayer</li><li>A conversation</li><li>Grief and loss</li><li>Questions about faith</li><li>Food for local families</li><li>Feeling lost or alone</li>
+      </ul>
+      <p class="help-note">Everything you share is kept private and handled with care. No judgment, no strings attached.</p>
+      <div class="help-crisis" role="note">
+        <strong>In crisis right now?</strong> If you or someone else is in danger, call <a href="tel:911">911</a>. If you’re thinking about suicide or need to talk to someone tonight, call or text <a href="tel:988">988</a> (Suicide &amp; Crisis Lifeline, free, any time).
+      </div>
+    </div>
+
+    <div class="visit-card">
+      <h2 class="h-lg">Send a prayer request</h2>
+      {{- with site.Params.prayerFormUrl }}
+      <form class="help-form" action="{{ . }}" method="POST">
+        <input type="hidden" name="_subject" value="New prayer or help request from the website">
+        <input type="text" name="_gotcha" class="help-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <fieldset>
+          <legend>What would you like?</legend>
+          <label class="help-choice"><input type="radio" name="request_type" value="Prayer" checked> Prayer</label>
+          <label class="help-choice"><input type="radio" name="request_type" value="Help"> Help with something</label>
+          <label class="help-choice"><input type="radio" name="request_type" value="Conversation"> Someone to talk to</label>
+        </fieldset>
+        <label>Your name <span class="muted">(optional)</span><input type="text" name="name" autocomplete="name"></label>
+        <label>Phone or email <span class="muted">(only if you’d like us to reach out)</span><input type="text" name="contact" autocomplete="email"></label>
+        <label>How can we pray for you or help?<textarea name="message" rows="6" required></textarea></label>
+        <label class="help-choice"><input type="checkbox" name="keep_private" value="Pastor only"> Keep this between me and the pastor</label>
+        <button class="btn btn-sun" type="submit">Send request</button>
+      </form>
+      {{- else }}
+      <p class="help-note">Online prayer requests are coming soon. Until then, give us a call at <a href="tel:{{ replace site.Params.phone "-" "" }}">{{ site.Params.phone }}</a> or send a message on <a href="{{ site.Params.facebook }}" rel="noopener">Facebook</a>.</p>
+      {{- end }}
+    </div>
+  </div>
+  <div class="wrap">
+    <blockquote class="verse help-verse">
+      <p>Casting all your care upon him; for he careth for you.</p>
+      <footer>1 Peter 5:7</footer>
+    </blockquote>
+  </div>
+</section>
+{{ end }}

@@ -10,6 +10,7 @@
           <p class="eyebrow">{{ .role }}</p>
           <h2 class="h-lg">{{ .name }}</h2>
           {{ range .bio }}<p>{{ . }}</p>{{ end }}
+          {{ if .link }}<p><a class="link-arrow" href="{{ strings.TrimPrefix "/" .link | relURL }}">Get to know {{ index (split .name " ") 0 }}</a></p>{{ end }}
         </div>
       </article>
       {{ end }}

@@ -9,6 +9,7 @@
       <p>{{ site.Params.address1 }}<br>{{ site.Params.address2 }}</p>
       <p><a href="tel:{{ replace site.Params.phone "-" "" }}">{{ site.Params.phone }}</a></p>
       <p><a href="{{ site.Params.mapsUrl }}" rel="noopener">Get directions →</a></p>
+      <p><a href="{{ "help/" | relURL }}">Need prayer or help? →</a></p>
     </div>
     <div>
       <h2 class="footer-h">Sundays</h2>

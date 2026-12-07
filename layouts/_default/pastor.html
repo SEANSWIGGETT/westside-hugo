@@ -1,0 +1,22 @@
+{{ define "main" }}
+{{ partial "page-hero.html" . }}
+<section class="section">
+  <div class="wrap">
+    <article class="leader pastor-card">
+      <div class="leader-photo">{{ partial "img.html" (dict "src" .Params.photo "alt" "Portrait of Pastor Faron Owen" "sizes" "(min-width: 900px) 340px, 100vw") }}</div>
+      <div class="leader-body prose">
+        <p class="eyebrow">Senior Pastor</p>
+        <h2 class="h-lg">Faron Owen</h2>
+        {{ with .Params.quote }}<p class="pastor-quote">{{ . }}</p>{{ end }}
+        {{ .Content }}
+        <div class="hero-actions">
+          {{ with .Params.video }}<a class="btn btn-sun" href="{{ . }}" rel="noopener">Watch: Meet Pastor Faron</a>{{ end }}
+          <a class="btn {{ if .Params.video }}btn-outline{{ else }}btn-sun{{ end }}" href="{{ site.Params.liveUrl }}" rel="noopener">Hear him preach on Facebook</a>
+          <a class="btn btn-outline" href="{{ "leaders/" | relURL }}">Meet the rest of the team</a>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+{{ partial "visit-cta.html" . }}
+{{ end }}

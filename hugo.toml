@@ -17,6 +17,8 @@ disableKinds = ["taxonomy", "term", "RSS"]
   facebook = "https://www.facebook.com/p/Westside-Community-Church-100066286074061/"
   # Paste the TikTok profile link here once the account exists; the footer link appears automatically.
   tiktok = ""
+  # Prayer form: create a free form at formspree.io, paste its endpoint here (https://formspree.io/f/xxxx) and the form appears on /help/.
+  prayerFormUrl = ""
   instagram ="https://www.instagram.com/westsidecommunitychurch1/"
   twitter = "https://twitter.com/WestsideCommKY"
   zoomId = "831 8979 1935"
@@ -29,14 +31,19 @@ disableKinds = ["taxonomy", "term", "RSS"]
     pageRef = "/about"
     weight = 10
   [[menus.main]]
+    name = "Meet the Pastor"
+    pageRef = "/pastor"
+    weight = 11
+    parent = "About"
+  [[menus.main]]
     name = "Leaders"
     pageRef = "/leaders"
-    weight = 11
+    weight = 12
     parent = "About"
   [[menus.main]]
     name = "Our Beliefs"
     pageRef = "/beliefs"
-    weight = 12
+    weight = 13
     parent = "About"
   [[menus.main]]
     name = "Kids & Youth"
@@ -54,6 +61,10 @@ disableKinds = ["taxonomy", "term", "RSS"]
     name = "Community Park"
     pageRef = "/park"
     weight = 50
+  [[menus.main]]
+    name = "Prayer"
+    pageRef = "/help"
+    weight = 55
   [[menus.main]]
     name = "Plan a Visit"
     pageRef = "/visit"
