@@ -25,3 +25,7 @@ Wednesday night activities follow the Lincoln County Schools calendar. If Lincol
 
 - Summer youth events for 6th–12th graders
 - Summer Wednesday lunch and activities for children
+
+## Trunk or Treat
+
+Every fall, church members decorate their trunks and hand out candy, with a free chili supper for everyone. It’s free and open to the whole community. [All about Trunk or Treat →](/trunk-or-treat/)

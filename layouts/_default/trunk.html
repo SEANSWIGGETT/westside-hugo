@@ -1,0 +1,51 @@
+{{ define "main" }}
+{{ partial "page-hero.html" . }}
+<section class="section">
+  <div class="wrap visit-grid trunk-grid">
+    <div class="visit-card">
+      <p class="eyebrow">Next Trunk or Treat</p>
+      {{- with .Params.date_next }}{{ $d := time.AsTime . }}
+      <h2 class="h-lg">{{ $d.Format "Monday, January 2" }}</h2>
+      {{- with $.Params.time_next }}<p class="trunk-time">{{ . }}</p>{{ end }}
+      {{- else }}
+      <h2 class="h-lg">Date coming soon</h2>
+      <p class="help-note">Trunk or Treat happens every fall around Halloween. Follow us on <a href="{{ site.Params.facebook }}" rel="noopener">Facebook</a> for the date.</p>
+      {{- end }}
+      <p class="visit-addr">{{ site.Params.address1 }}<br>{{ site.Params.address2 }}</p>
+      <ul class="tags" aria-label="Good to know">
+        <li>Completely free</li><li>Free chili supper</li><li>Everyone welcome</li><li>About 300 people</li>
+      </ul>
+      <div class="hero-actions">
+        <a class="btn btn-sun" href="{{ site.Params.mapsUrl }}" rel="noopener">Get directions</a>
+        <a class="btn btn-outline" href="{{ site.Params.facebook }}" rel="noopener">Updates on Facebook</a>
+      </div>
+    </div>
+    <div class="visit-card prose">
+      <h2 class="h-lg">What it is</h2>
+      <p>Trunk or Treat is one of Westside’s biggest nights of the year. Church members decorate their car trunks and hand out candy to every kid who comes by. It’s an easy way for families to trick-or-treat, all in one place.</p>
+      <p>And everyone gets a <strong>free chili supper</strong>, on us.</p>
+      <p><strong>It’s completely free and open to everyone.</strong> You don’t have to go to Westside, and nobody is going to give you a sales pitch. We just love seeing Hustonville come out and have a good time together.</p>
+    </div>
+  </div>
+
+  <div class="wrap faq-wrap">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">Good to know</p>
+        <h2 class="h-xl">Questions families ask</h2>
+      </div>
+    </div>
+    <div class="faq">
+      <details open><summary>Does it cost anything?</summary><p>No. The candy and the chili supper are both free. Just come.</p></details>
+      <details><summary>Do we have to go to Westside?</summary><p>Not at all. Trunk or Treat is for the whole community, whether you’ve been to church here or never set foot inside.</p></details>
+      <details><summary>Should the kids wear costumes?</summary><p>Costumes are part of the fun, so wear one if you’ve got one.</p></details>
+      <details><summary>Can I decorate a trunk or help out?</summary><p>We’d love that. Give the church a call at <a href="tel:{{ replace site.Params.phone "-" "" }}">{{ site.Params.phone }}</a> or message us on <a href="{{ site.Params.facebook }}" rel="noopener">Facebook</a>.</p></details>
+    </div>
+  </div>
+
+  {{- with .Params.photos }}
+  <div class="wrap">{{ $.RenderString (printf "{{< gallery %q >}}" .) }}</div>
+  {{- end }}
+</section>
+{{ partial "visit-cta.html" . }}
+{{ end }}
