@@ -10,7 +10,7 @@
       <p class="eyebrow">{{ .Params.card_label | default .Title }}</p>
       {{- if $upcoming }}
       <h2 class="h-lg">{{ $d.Format "Monday, January 2" }}</h2>
-      {{- with .Params.time_next }}<p class="trunk-time">{{ . }}</p>{{ end }}
+      {{- with .Params.time_next }}<p class="trunk-time">{{ . }}</p>{{ else }}<p class="help-note">Time coming soon. Check back here or on <a href="{{ site.Params.facebook }}" rel="noopener">Facebook</a>.</p>{{ end }}
       {{- else if not $d }}
       <h2 class="h-lg">Date coming soon</h2>
       {{- else }}

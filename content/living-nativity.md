@@ -20,7 +20,7 @@ We’re celebrating with **Happy Birthday Jesus cake**.
 
 ## Youth Christmas Party
 
-The youth are having their **Christmas Party** the same day.
+The youth are having their **[Christmas Party](/youth-christmas-party/)** the same day.
 
 Can’t make it in person? Worship streams live on [Facebook](https://www.facebook.com/p/Westside-Community-Church-100066286074061/).
 
