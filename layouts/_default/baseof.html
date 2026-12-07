@@ -19,6 +19,8 @@
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"Church","name":"{{ site.Title }}","telephone":"{{ site.Params.phone }}","url":"{{ site.BaseURL }}","address":{"@type":"PostalAddress","streetAddress":"{{ site.Params.address1 }}","addressLocality":"Hustonville","addressRegion":"KY","postalCode":"40437","addressCountry":"US"}}
   </script>
+  {{- /* Visitor counter (GoatCounter: no cookies, no personal data). Only on the published site, never in local previews. */ -}}
+  {{ if and hugo.IsProduction site.Params.goatcounter }}<script data-goatcounter="https://{{ site.Params.goatcounter }}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>{{ end }}
 </head>
 <body class="{{ if .IsHome }}is-home{{ end }}">
   <a class="skip" href="#main">Skip to content</a>

@@ -19,6 +19,9 @@ disableKinds = ["taxonomy", "term", "RSS"]
   tiktok = ""
   # Prayer form: create a free form at formspree.io, paste its endpoint here (https://formspree.io/f/xxxx) and the form appears on /help/.
   prayerFormUrl = ""
+  # Visitor counter: sign up free at goatcounter.com, then put just your site code here (for https://westside.goatcounter.com that is "westside").
+  # Tip: link the site from Facebook and TikTok as /?ref=facebook and /?ref=tiktok so each shows up by name.
+  goatcounter = ""
   instagram ="https://www.instagram.com/westsidecommunitychurch1/"
   twitter = "https://twitter.com/WestsideCommKY"
   zoomId = "831 8979 1935"
