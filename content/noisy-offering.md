@@ -15,7 +15,7 @@ tags: ["Spare change welcome", "Everyone welcome", "Streamed on Facebook Live"]
 
 On Noisy Offering Sunday, we collect coins, and the louder the better. Empty your pockets, raid the car cup holder, crack open the piggy bank, and bring it all to worship.
 
-The same Sunday there’s a **[Children’s Moment](/childrens-moment/) with Debbie** and **Pastoral Prayer Times**.
+The same Sunday there’s a **[Children’s Moment](/childrens-moment/) with Debbie** and **[Pastoral Prayer Times](/pastoral-prayer/)**.
 
 Later that day: the [Packing Party & Soup Supper](/packing-party/) at 5:00 pm.
 
