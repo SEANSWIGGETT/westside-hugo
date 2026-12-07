@@ -90,7 +90,7 @@
       {{ partial "img.html" (dict "src" "home-1.jpg" "alt" "A rainbow arching over the church and its fields" "sizes" "(min-width: 900px) 40vw, 100vw" "class" "rounded events-photo") }}
     </div>
     <div>
-      {{ partial "events.html" (dict "limit" 8) }}
+      {{ partial "events.html" (dict "limit" 10) }}
       <h3 class="h-sm mt">Each month</h3>
       <ul class="monthly">
         {{ range hugo.Data.schedule.monthly }}
