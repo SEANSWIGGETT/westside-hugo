@@ -1,13 +1,17 @@
 # Latest message card on the home page.
 # Each week: copy the new Facebook video link, update `latest`, and move the old one to the top of `earlier`.
 # Tip: open the video on Facebook, click Share > Copy link, and paste it as `url`.
-series: Everyday Holiness
+series: "Beyond the Nativity: Christmas According to the Gospels"
 latest:
-  title: "Gratitude: The Fruit of Grace"
-  date: 2026-11-22
-  length: 1 hr 11 min
-  url: https://www.facebook.com/100066286074061/videos/1881412026324760/
+  title: "Week 2: Matthew"
+  date: 2026-12-06
+  length: 1 hr 49 min
+  url: https://www.facebook.com/100066286074061/videos/1523279929674448/
 earlier:
+  - title: "Week One: Mark"
+    url: https://www.facebook.com/100066286074061/videos/1480591734029243/
+  - title: "Gratitude: The Fruit of Grace"
+    url: https://www.facebook.com/100066286074061/videos/1881412026324760/
   - title: "Enough: The Freedom of Contentment"
     url: https://www.facebook.com/100066286074061/videos/1484128707015000/
   - title: How Christ Followers Live Differently From the World
