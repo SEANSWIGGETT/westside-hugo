@@ -1,35 +1,44 @@
 # Upcoming events. Past dates drop off automatically at build time.
 - date: 2026-12-06
-  name: Churchwide Annual Meeting
+  name: Annual Church Meeting
+  note: Communion Sunday
 - date: 2026-12-09
-  name: Santa Shop
-  note: Also December 13
+  name: Santa Store & Youth Shopping
+  time: "6:00 – 7:30 pm"
+  note: Santa Store for Pre-K – 4th grade · Youth shopping & Chick-fil-A · Program practice
 - date: 2026-12-12
   name: Winter Market
   time: "10 am – 3 pm"
   url: https://docs.google.com/forms/d/e/1FAIpQLSdQ7gwecU1rX3O9RJUGXxY3itUopkLtjlxHyOYC5q_cNVwrRg/viewform
   cta: Vendor sign-up
 - date: 2026-12-13
-  name: Santa Shop
-- date: 2026-12-13
   name: Packing Party & Soup Supper
-  note: Deadline for Angel Tree gifts
+  time: "5:00 pm"
+  note: Noisy Offering Sunday · Deadline for Angel Tree gifts
   url: /angel-tree/
   cta: Angel Tree
 - date: 2026-12-16
-  name: Christmas Children's Program
+  name: "Children’s Christmas Program: “Jesus Loves You Snow Much!”"
+  time: "6:00 – 7:30 pm"
+  note: Christmas Dinner · Quilt Drawing
 - date: 2026-12-20
-  name: Living Nativity
-  note: During worship
+  name: Living Nativity & Youth Christmas Party
+  note: Living Nativity during worship · Happy Birthday Jesus cake
 - date: 2026-12-21
   name: Sweet Swap
   time: "6:00 pm"
+- date: 2026-12-23
+  name: No Wednesday programming
 - date: 2026-12-24
   name: Christmas Eve Service
   time: "7:00 pm"
   note: Everyone welcome · Streamed on Facebook Live
   url: /christmas-eve/
   cta: Details
+- date: 2026-12-27
+  name: No Sunday School
+- date: 2026-12-30
+  name: No Wednesday programming
 - date: 2027-03-28
   name: Easter Sunday
   url: /easter/
