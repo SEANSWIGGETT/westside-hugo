@@ -9,6 +9,9 @@
       {{- if $upcoming }}
       <h2 class="h-lg">{{ $d.Format "Monday, January 2" }}</h2>
       {{- with .Params.time_next }}<p class="trunk-time">{{ . }}</p>{{ else }}<p class="help-note">Service time coming soon. Check back here or on <a href="{{ site.Params.facebook }}" rel="noopener">Facebook</a>.</p>{{ end }}
+      {{- else if not $d }}
+      <h2 class="h-lg">Date coming soon</h2>
+      <p class="help-note">Check back here or on <a href="{{ site.Params.facebook }}" rel="noopener">Facebook</a>.</p>
       {{- else }}
       <h2 class="h-lg">Next year’s date coming soon</h2>
       {{- end }}
@@ -29,6 +32,7 @@
       <h3>Can’t make it in person?</h3>
       <p>Watch the service live on <a href="{{ site.Params.liveUrl }}" rel="noopener">Facebook</a> from home.</p>
       {{- end }}
+      {{- with .Params.see_also }}<p><a class="link-arrow" href="{{ strings.TrimPrefix "/" .url | relURL }}">{{ .text }}</a></p>{{ end }}
       <p><a class="link-arrow" href="{{ "visit/" | relURL }}">What to expect at Westside</a></p>
     </div>
   </div>

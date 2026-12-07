@@ -10,4 +10,7 @@ time_next: "6:00 pm"
 streamed: true
 card_label: Christmas Eve service
 first_visit: Christmas Eve is a great night for a first visit.
+see_also:
+  url: /service-of-light/
+  text: Our Christmas-season Service of Light
 ---
