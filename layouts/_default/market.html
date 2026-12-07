@@ -1,0 +1,37 @@
+{{ define "main" }}
+{{ partial "page-hero.html" . }}
+{{- $d := "" }}{{ with .Params.date_next }}{{ $d = time.AsTime . }}{{ end }}
+{{- $upcoming := and $d (ge ($d.Format "2006-01-02") (now.Format "2006-01-02")) }}
+<section class="section">
+  <div class="wrap visit-grid">
+    <div class="visit-card">
+      <p class="eyebrow">Winter Market</p>
+      {{- if $upcoming }}
+      <h2 class="h-lg">{{ $d.Format "Monday, January 2" }}</h2>
+      {{- with .Params.time_next }}<p class="trunk-time">{{ . }}</p>{{ end }}
+      {{- else }}
+      <h2 class="h-lg">Next year’s date coming soon</h2>
+      {{- end }}
+      <p class="visit-addr">{{ site.Params.address1 }}<br>{{ site.Params.address2 }}</p>
+      <ul class="tags" aria-label="Good to know">
+        <li>Local vendors</li><li>Holiday shopping</li><li>Everyone welcome</li>
+      </ul>
+      <div class="hero-actions">
+        <a class="btn btn-sun" href="{{ site.Params.mapsUrl }}" rel="noopener">Get directions</a>
+        <a class="btn btn-outline" href="{{ site.Params.facebook }}" rel="noopener">Updates on Facebook</a>
+      </div>
+    </div>
+    <div class="visit-card prose">
+      <h2 class="h-lg">Come shop</h2>
+      <p>Get some Christmas shopping done close to home and support local vendors while you’re at it. Bring a friend and make a morning of it.</p>
+      {{- with .Params.vendor_url }}
+      <h2 class="h-lg">Want to be a vendor?</h2>
+      <p>Fill out the vendor application and we’ll be in touch.</p>
+      <p><a class="btn btn-sun" href="{{ . }}" rel="noopener">Vendor sign-up</a></p>
+      {{- end }}
+      <h3>Questions?</h3>
+      <p>Give the church a call at <a href="tel:{{ replace site.Params.phone "-" "" }}">{{ site.Params.phone }}</a> or message us on <a href="{{ site.Params.facebook }}" rel="noopener">Facebook</a>.</p>
+    </div>
+  </div>
+</section>
+{{ end }}

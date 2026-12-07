@@ -557,3 +557,4 @@ body.nav-open .new-here { opacity: 0; pointer-events: none; }
 
 /* Trunk or Treat */
 .trunk-time { font-weight: 700; font-size: 1.15rem; color: var(--gold-text); margin: -.25rem 0 0; }
+.trunk-time + .visit-addr, .help-note + .visit-addr { margin-top: 1rem; }
