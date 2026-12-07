@@ -16,6 +16,6 @@ At the Santa Store, kids in **Pre-K through 4th grade** get to do their own Chri
 
 ## Same night for older kids
 
-The same night, the youth have **youth shopping and Chick-fil-A**. It’s also **program practice** night for the Children’s Christmas Program, “Jesus Loves You Snow Much!”, on December 16.
+The same night, the youth have **youth shopping and Chick-fil-A**. It’s also **program practice** night for the [Children’s Christmas Program](/childrens-program/), “Jesus Loves You Snow Much!”, on December 16.
 
 [More for kids & youth →](/children-and-youth/)
