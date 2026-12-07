@@ -18,7 +18,7 @@ Wednesday night activities follow the Lincoln County Schools calendar. If Lincol
 
 **Sunday School** meets at 9:00 am in the basement, with a light breakfast at 8:45.
 
-**Children’s Church** meets in the basement during the worship service, and a **nursery** is available every Sunday.
+**Children’s Church** meets in the basement during the worship service, and a **nursery** is available every Sunday. Kids also have their own [Children’s Moment](/childrens-moment/) during worship.
 {{< /feature >}}
 
 ## Summer
