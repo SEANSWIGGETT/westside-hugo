@@ -7,7 +7,7 @@ aliases: ["/angeltree/"]
 
 ## Gifts are due Sunday, December 13
 
-Bring your Angel Tree gifts to the **Packing Party & Soup Supper** on Sunday, December 13.
+Bring your Angel Tree gifts to the **[Packing Party & Soup Supper](/packing-party/)** on Sunday, December 13, at 5:00 pm.
 
 ## How to help
 
