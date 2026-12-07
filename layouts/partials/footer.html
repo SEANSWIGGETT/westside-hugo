@@ -2,7 +2,7 @@
   <div class="wrap footer-grid">
     <div>
       {{ with resources.Get "images/logo.png" }}{{ with .Resize "280x webp" }}<img class="footer-logo" src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}" alt="Westside Community Church">{{ end }}{{ end }}
-      <p class="muted">An independent church rooted in Scripture and the Wesleyan tradition, serving Hustonville, Moreland and beyond.</p>
+      <p class="muted">Making disciples of Jesus that love God and love people. Real people, real community, serving Hustonville, Moreland and beyond.</p>
     </div>
     <div>
       <h2 class="footer-h">Find us</h2>
@@ -18,9 +18,10 @@
     <div>
       <h2 class="footer-h">Follow</h2>
       <ul class="social">
-        <li><a href="{{ site.Params.facebook }}" rel="noopener">Facebook</a></li>
-        <li><a href="{{ site.Params.instagram }}" rel="noopener">Instagram</a></li>
-        <li><a href="{{ site.Params.twitter }}" rel="noopener">X / Twitter</a></li>
+        {{ with site.Params.facebook }}<li><a href="{{ . }}" rel="noopener">Facebook</a></li>{{ end }}
+        {{ with site.Params.tiktok }}<li><a href="{{ . }}" rel="noopener">TikTok</a></li>{{ end }}
+        {{ with site.Params.instagram }}<li><a href="{{ . }}" rel="noopener">Instagram</a></li>{{ end }}
+        {{ with site.Params.twitter }}<li><a href="{{ . }}" rel="noopener">X / Twitter</a></li>{{ end }}
       </ul>
     </div>
   </div>

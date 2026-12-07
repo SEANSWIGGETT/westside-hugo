@@ -15,7 +15,9 @@ disableKinds = ["taxonomy", "term", "RSS"]
   givingUrl = "http://westsideky.churchcenter.com/giving"
   liveUrl = "https://www.facebook.com/p/Westside-Community-Church-100066286074061/"
   facebook = "https://www.facebook.com/p/Westside-Community-Church-100066286074061/"
-  instagram = "https://www.instagram.com/westsidecommunitychurch1/"
+  # Paste the TikTok profile link here once the account exists; the footer link appears automatically.
+  tiktok = ""
+  instagram ="https://www.instagram.com/westsidecommunitychurch1/"
   twitter = "https://twitter.com/WestsideCommKY"
   zoomId = "831 8979 1935"
   brochure = "https://www.westsideky.com/_files/ugd/2bf7ba_e2ec215d2e394e02b8c5d0b1365f4b04.pdf"

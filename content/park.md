@@ -10,6 +10,14 @@ Westside Community Church committed to building a destination public park on the
 
 **The park is open from dawn to dusk**, and everyone is welcome.
 
+## This park is for you
+
+You don’t have to attend Westside to use the park. It’s here for the whole community: bring the kids after school, take a walk, have a picnic or just enjoy some fresh air. No sign-up, no strings attached.
+
+## Built so every child can play
+
+The playground includes accessible equipment, such as an **adaptive swing** and **wheelchair-friendly play equipment**, so kids of all abilities can play together.
+
 {{< gallery "park-1.jpg|The playground and walking path, park-3.jpg|The playground under a blue sky, home-1.jpg|A rainbow over the church grounds" >}}
 
 ## Help the park grow
