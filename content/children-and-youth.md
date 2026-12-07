@@ -29,3 +29,7 @@ Wednesday night activities follow the Lincoln County Schools calendar. If Lincol
 ## Trunk or Treat
 
 Every fall, church members decorate their trunks and hand out candy, with a free chili supper for everyone. It’s free and open to the whole community. [All about Trunk or Treat →](/trunk-or-treat/)
+
+## Vacation Bible School
+
+A week of Bible stories, music, games and crafts every summer. [About VBS →](/vbs/)

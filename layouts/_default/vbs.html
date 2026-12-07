@@ -1,0 +1,32 @@
+{{ define "main" }}
+{{ partial "page-hero.html" . }}
+<section class="section">
+  <div class="wrap visit-grid">
+    <div class="visit-card">
+      <p class="eyebrow">Next VBS</p>
+      {{- with .Params.dates_next }}
+      <h2 class="h-lg">{{ . }}</h2>
+      {{- with $.Params.time_next }}<p class="trunk-time">{{ . }}</p>{{ end }}
+      {{- else }}
+      <h2 class="h-lg">Dates coming soon</h2>
+      <p class="help-note">VBS dates will be posted here and on <a href="{{ site.Params.facebook }}" rel="noopener">Facebook</a>.</p>
+      {{- end }}
+      {{- with .Params.ages }}<p><strong>Who it’s for:</strong> {{ . }}</p>{{ end }}
+      <p class="visit-addr">{{ site.Params.address1 }}<br>{{ site.Params.address2 }}</p>
+      <div class="hero-actions">
+        {{- with .Params.register_url }}<a class="btn btn-sun" href="{{ . }}" rel="noopener">Register</a>{{ end }}
+        <a class="btn {{ if .Params.register_url }}btn-outline{{ else }}btn-sun{{ end }}" href="{{ site.Params.mapsUrl }}" rel="noopener">Get directions</a>
+        <a class="btn btn-outline" href="{{ site.Params.facebook }}" rel="noopener">Updates on Facebook</a>
+      </div>
+    </div>
+    <div class="visit-card prose">
+      <h2 class="h-lg">What is VBS?</h2>
+      <p>Vacation Bible School is a week packed with Bible stories, music, games and crafts. Kids learn about Jesus, make friends and have a blast doing it.</p>
+      <h3>Questions or want to volunteer?</h3>
+      <p>Give the church a call at <a href="tel:{{ replace site.Params.phone "-" "" }}">{{ site.Params.phone }}</a> or message us on <a href="{{ site.Params.facebook }}" rel="noopener">Facebook</a>.</p>
+      <p><a class="link-arrow" href="{{ "children-and-youth/" | relURL }}">More for kids &amp; youth</a></p>
+    </div>
+  </div>
+</section>
+{{ partial "visit-cta.html" . }}
+{{ end }}
