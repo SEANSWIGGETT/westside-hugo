@@ -5,10 +5,10 @@
 <section class="section">
   <div class="wrap visit-grid">
     <div class="visit-card">
-      <p class="eyebrow">Christmas Eve service</p>
+      <p class="eyebrow">{{ .Params.card_label | default "Service" }}</p>
       {{- if $upcoming }}
       <h2 class="h-lg">{{ $d.Format "Monday, January 2" }}</h2>
-      {{- with .Params.time_next }}<p class="trunk-time">{{ . }}</p>{{ end }}
+      {{- with .Params.time_next }}<p class="trunk-time">{{ . }}</p>{{ else }}<p class="help-note">Service time coming soon. Check back here or on <a href="{{ site.Params.facebook }}" rel="noopener">Facebook</a>.</p>{{ end }}
       {{- else }}
       <h2 class="h-lg">Next year’s date coming soon</h2>
       {{- end }}
@@ -23,7 +23,7 @@
     </div>
     <div class="visit-card prose">
       <h2 class="h-lg">Never been to Westside?</h2>
-      <p>Christmas Eve is a great night for a first visit. Nobody expects you to know the songs or what to do, and there’s no dress code: wear what you’re comfortable in.</p>
+      <p>{{ .Params.first_visit | default "It’s a great day for a first visit." }} Nobody expects you to know the songs or what to do, and there’s no dress code: wear what you’re comfortable in.</p>
       <p>If you haven’t been to church in years, or you’re not sure what you believe, you’re welcome here. You don’t have to be perfect to be welcome.</p>
       {{- if .Params.streamed }}
       <h3>Can’t make it in person?</h3>
