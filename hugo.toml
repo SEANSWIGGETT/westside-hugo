@@ -12,7 +12,7 @@ disableKinds = ["taxonomy", "term", "RSS"]
   phone = "606-346-5035"
   mapsUrl = "https://www.google.com/maps/search/?api=1&query=2875+US+Highway+127+Hustonville+KY+40437"
   mapsEmbed = "https://www.google.com/maps?q=2875+US+Highway+127,+Hustonville,+KY+40437&output=embed"
-  givingUrl = "http://westsideky.churchcenter.com/giving"
+  givingUrl = "https://westsideky.churchcenter.com/giving"
   liveUrl = "https://www.facebook.com/p/Westside-Community-Church-100066286074061/"
   facebook = "https://www.facebook.com/p/Westside-Community-Church-100066286074061/"
   # Paste the TikTok profile link here once the account exists; the footer link appears automatically.

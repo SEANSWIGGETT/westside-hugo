@@ -6,7 +6,8 @@
       <p class="eyebrow">Online</p>
       <h2 class="h-lg">Give once or set up a recurring gift</h2>
       <p>Make a one-time donation, or set up a recurring donation or tithe securely through Church Center.</p>
-      <a class="btn btn-sun btn-lg" href="{{ site.Params.givingUrl }}" rel="noopener">Give now</a>
+      <a class="btn btn-sun btn-lg" href="{{ site.Params.givingUrl }}" rel="noopener" data-open-in-church-center-modal="true">Give now</a>
+      <p class="give-secure">Secure giving powered by Planning Center. Opens right here on this page.</p>
     </div>
     <div class="give-card">
       {{ with resources.Get "images/church-center.png" }}<img class="app-icon" src="{{ .RelPermalink }}" width="72" height="72" alt="">{{ end }}
@@ -21,4 +22,7 @@
   </div>
   <div class="wrap prose-wrap"><div class="prose">{{ .Content }}</div></div>
 </section>
+{{/* Planning Center's official Church Center modal: links marked data-open-in-church-center-modal open the
+     giving form in an overlay on this page. Without the script (or with JS off) the link still opens Church Center. */}}
+<script src="https://js.churchcenter.com/modal/v1" defer></script>
 {{ end }}
