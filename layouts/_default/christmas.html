@@ -1,0 +1,36 @@
+{{ define "main" }}
+{{ partial "page-hero.html" . }}
+{{- $d := "" }}{{ with .Params.date_next }}{{ $d = time.AsTime . }}{{ end }}
+{{- $upcoming := and $d (ge ($d.Format "2006-01-02") (now.Format "2006-01-02")) }}
+<section class="section">
+  <div class="wrap visit-grid">
+    <div class="visit-card">
+      <p class="eyebrow">Christmas Eve service</p>
+      {{- if $upcoming }}
+      <h2 class="h-lg">{{ $d.Format "Monday, January 2" }}</h2>
+      {{- with .Params.time_next }}<p class="trunk-time">{{ . }}</p>{{ end }}
+      {{- else }}
+      <h2 class="h-lg">Next year’s date coming soon</h2>
+      {{- end }}
+      <p class="visit-addr">{{ site.Params.address1 }}<br>{{ site.Params.address2 }}</p>
+      <ul class="tags" aria-label="Good to know">
+        <li>Everyone welcome</li><li>Come as you are</li>{{ if .Params.streamed }}<li>Streamed on Facebook Live</li>{{ end }}
+      </ul>
+      <div class="hero-actions">
+        <a class="btn btn-sun" href="{{ site.Params.mapsUrl }}" rel="noopener">Get directions</a>
+        {{- if .Params.streamed }}<a class="btn btn-outline" href="{{ site.Params.liveUrl }}" rel="noopener"><span class="live-dot" aria-hidden="true"></span> Watch live</a>{{ end }}
+      </div>
+    </div>
+    <div class="visit-card prose">
+      <h2 class="h-lg">Never been to Westside?</h2>
+      <p>Christmas Eve is a great night for a first visit. Nobody expects you to know the songs or what to do, and there’s no dress code: wear what you’re comfortable in.</p>
+      <p>If you haven’t been to church in years, or you’re not sure what you believe, you’re welcome here. You don’t have to be perfect to be welcome.</p>
+      {{- if .Params.streamed }}
+      <h3>Can’t make it in person?</h3>
+      <p>Watch the service live on <a href="{{ site.Params.liveUrl }}" rel="noopener">Facebook</a> from home.</p>
+      {{- end }}
+      <p><a class="link-arrow" href="{{ "visit/" | relURL }}">What to expect at Westside</a></p>
+    </div>
+  </div>
+</section>
+{{ end }}
